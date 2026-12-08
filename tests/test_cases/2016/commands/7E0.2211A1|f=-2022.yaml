@@ -4,8 +4,8 @@ test_cases:
     CANYON_RUNTM: 0
   response: 7E8056211A10000
 - expected_values:
-    CANYON_RUNTM: 2271
-  response: 7E8056211A108DF
+    CANYON_RUNTM: 763
+  response: 7E8056211A102FB
 - expected_values:
     CANYON_RUNTM: 2383
   response: 7E8056211A1094F
