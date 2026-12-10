@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.222434
+test_cases:
+- expected_values:
+    CANYON_ECM_AXLE_TQ_DRIVER_REQ: -429
+  response: '7E8056224345659'
+- expected_values:
+    CANYON_ECM_AXLE_TQ_DRIVER_REQ: -262
+  response: '7E8056224345700'
+- expected_values:
+    CANYON_ECM_AXLE_TQ_DRIVER_REQ: 249
+  response: 7E80562243458FF
+- expected_values:
+    CANYON_ECM_AXLE_TQ_DRIVER_REQ: 2427
+  response: '7E8056224346181'

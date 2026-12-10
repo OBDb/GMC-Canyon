@@ -1,0 +1,14 @@
+command_id: 7E2.7EA.222862
+test_cases:
+- expected_values:
+    CANYON_TRANS_P: 7644
+  response: 7EA056228621DDC
+- expected_values:
+    CANYON_TRANS_P: 11264
+  response: 7EA056228622C00
+- expected_values:
+    CANYON_TRANS_P: 18687
+  response: 7EA0562286248FF
+- expected_values:
+    CANYON_TRANS_P: 19865
+  response: 7EA056228624D99

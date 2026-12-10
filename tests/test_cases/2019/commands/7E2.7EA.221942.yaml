@@ -1,0 +1,11 @@
+command_id: 7E2.7EA.221942
+test_cases:
+- expected_values:
+    CANYON_OUTPUT_SHFT_SPD: 0
+  response: 7EA056219420000
+- expected_values:
+    CANYON_OUTPUT_SHFT_SPD: 5.25
+  response: 7EA0562194215FB
+- expected_values:
+    CANYON_OUTPUT_SHFT_SPD: 21.25
+  response: 7EA05621942558B
