@@ -7,8 +7,8 @@ test_cases:
     EQ_RAT: 0.77246
   response: 18DAF11104414462E0
 - expected_values:
-    EQ_RAT: 0.94531
-  response: 18DAF1110441447900
+    EQ_RAT: 0.77344
+  response: 18DAF1110441446300
 - expected_values:
     EQ_RAT: 1
   response: 18DAF1110441448000
