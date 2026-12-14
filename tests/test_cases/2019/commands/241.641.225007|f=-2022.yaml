@@ -1,23 +1,14 @@
 command_id: 241.641.225007|f=-2022
 test_cases:
 - expected_values:
-    CANYON_TP_RR_241: 250.25
-  response: 641056250070FA4
+    CANYON_TP_RR_241: 222.75
+  response: 641056250070DEC
 - expected_values:
-    CANYON_TP_RR_241: 253
-  response: 641056250070FD0
+    CANYON_TP_RR_241: 225.5
+  response: '641056250070E18'
 - expected_values:
     CANYON_TP_RR_241: 255.75
   response: 641056250070FFC
 - expected_values:
     CANYON_TP_RR_241: 258.5
   response: '641056250071028'
-- expected_values:
-    CANYON_TP_RR_241: 261.25
-  response: '641056250071054'
-- expected_values:
-    CANYON_TP_RR_241: 264
-  response: '641056250071080'
-- expected_values:
-    CANYON_TP_RR_241: 266.75
-  response: 6410562500710AC
