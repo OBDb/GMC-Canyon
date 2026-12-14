@@ -4,8 +4,8 @@ test_cases:
     VSS: 0
   response: 7E803410D00
 - expected_values:
-    VSS: 38
-  response: 7E803410D26
+    VSS: 100
+  response: 7E803410D64
 - expected_values:
-    VSS: 65
-  response: 7E803410D41
+    VSS: null
+  response: 7E803410DFF
