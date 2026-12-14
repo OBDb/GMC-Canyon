@@ -10,6 +10,7 @@ supported_commands_by_ecu:
   - 241.641.225007|f=-2022:CANYON_TP_RR_241
   - 241.641.225008|f=-2022:CANYON_TP_RL_241
   "7DF":
+  - 7DF.0104
   - 7DF.0106
   - 7DF.010D
   - 7DF.0144
