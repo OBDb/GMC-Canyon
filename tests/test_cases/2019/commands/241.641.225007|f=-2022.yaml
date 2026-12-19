@@ -1,6 +1,9 @@
 command_id: 241.641.225007|f=-2022
 test_cases:
 - expected_values:
+    CANYON_TP_RR_241: 189.75
+  response: 641056250070BDC
+- expected_values:
     CANYON_TP_RR_241: 192.5
   response: 641056250070C08
 - expected_values:
