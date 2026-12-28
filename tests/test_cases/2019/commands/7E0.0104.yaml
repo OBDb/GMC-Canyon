@@ -7,6 +7,11 @@ test_cases:
     LOAD_PCT: 100
   response: 7E8034104FF
 - expected_values:
+    LOAD_PCT: 0
+  response: |-
+    7E8100841040000BFFF
+    7E821B993AAAAAAAAAA
+- expected_values:
     LOAD_PCT: 11.37255
   response: |-
     7E8100841041D00BFFF
