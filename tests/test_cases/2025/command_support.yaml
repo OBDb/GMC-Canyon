@@ -133,6 +133,7 @@ supported_commands_by_ecu:
   - DB33.0106:SHRTFT1
   - DB33.010C:RPM
   - DB33.010D:VSS
+  - DB33.010F:IAT
   - DB33.0110:MAF
   - DB33.0111:TP
   - DB33.0131:CLR_DIST
@@ -706,5 +707,3 @@ unsupported_commands_by_ecu:
   - DACB.2227C6
   - DACB.222AF5
   - DACB.222B43
-  "DB33":
-  - DB33.010F:IAT
