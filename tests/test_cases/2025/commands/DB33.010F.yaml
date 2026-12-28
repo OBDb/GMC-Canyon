@@ -9,3 +9,12 @@ test_cases:
 - expected_values:
     IAT: 16
   response: 18DAF11103410F38
+- expected_values:
+    IAT: 20
+  response: 18DAF11103410F3C
+- expected_values:
+    IAT: 21
+  response: 18DAF11103410F3D
+- expected_values:
+    IAT: 25
+  response: 18DAF11103410F41
