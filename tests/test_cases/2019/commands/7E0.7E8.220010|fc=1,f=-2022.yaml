@@ -4,8 +4,8 @@ test_cases:
     CANYON_MAF: 0
   response: '7E8056200100000'
 - expected_values:
-    CANYON_MAF: 5.1
-  response: 7E80562001001FE
+    CANYON_MAF: 15.35
+  response: 7E80562001005FF
 - expected_values:
     CANYON_MAF: 68.99
   response: 7E8056200101AF3
